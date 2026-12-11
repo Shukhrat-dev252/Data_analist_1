@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Raw data (too large, download from Kaggle instead)
+data/
+*.csv
+*.zip
+
+# Secrets
+.env
